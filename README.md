@@ -47,4 +47,5 @@ Quer um site ou sistema sob medida? Fale comigo:
 
 - 🪪 [Cartão virtual](https://clodoaldofernandes.com.br/cartaovirtual)
 - 💼 [LinkedIn](https://www.linkedin.com/in/clodoaldofernandes/)
+- 📸 [Instagram](https://www.instagram.com/clodoaldofernandess/)
 - 🌐 [clodoaldofernandes.com.br](https://clodoaldofernandes.com.br)
